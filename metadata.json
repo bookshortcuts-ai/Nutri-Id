@@ -1,0 +1,6 @@
+{
+  "name": "NutriID",
+  "description": "Smart School Health & Canteen Platform with AI meal recommendations, role-based dashboards, wallet management, QR system, and canteen analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
